@@ -1,0 +1,37 @@
+Colors
+Brand Color
+HEX: #ffe277
+HSL: 47, 100%, 73%
+RGB: 255, 226, 119
+CMKY: 0, 0, 11, 53
+#1c1c1c
+#b2a880
+Fonts
+Poppins
+
+
+About Us
+Heladerías Gizeh, desde 1979, ofrece cremas heladas artesanales de calidad excepcional en Loma Hermosa, San Martín, Bs. As. Fundada por Don Salvador Bonanno, nos hemos adaptado a las necesidades de nuestros clientes, manteniendo nuestro sabor característico. Con una amplia variedad de sabores que incluyen delicias como Nutella y Turrón Turco, continuamos brindando experiencias deliciosas con un servicio ágil y atenciones modernas, como el pago con QR y envíos a domicilio. Abiertos de martes a domingos, invitamos a todos a disfrutar de nuestros helados que han sido un favorito local por más de 40 años.
+
+
+Mission/Vision
+Mission
+Crear momentos de felicidad y satisfacción a través de nuestras cremas heladas artesanales, comprometidos con la calidad y el servicio excepcional.
+Vision
+Ser la heladería artesanal de referencia en la región, innovando constantemente para ofrecer los sabores más auténticos y deliciosos, mientras seguimos honrando nuestra tradición de excelencia desde 1979.
+
+Values
+Calidad ArtesanalCalidad Artesanal
+InnovaciónInnovación
+Tradición FamiliarTradición Familiar
+
+Slogan/Voice
+Slogan
+Sabores que perduran
+
+Tone
+Cálido y acogedor
+Auténtico y tradicional
+Innovador y confiable
+
+
